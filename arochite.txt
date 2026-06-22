@@ -92,18 +92,16 @@ button:hover{
         <h2>💌 Para Ariana</h2>
 
         <p>
-            Ariana, gracias por cada momento que compartimos.
-            Desde que llegaste a mi vida, todo es más bonito.
-            Tu sonrisa alegra mis días y tu compañía hace que
-            cada momento valga la pena.
+            Ariana, Gracias por hacerme el hombre mas feliz del mundo ademas te agradezco por estar a mi lado
+            perdon si aveces no se reaccionar bien al amor que me da mi morenita hermosa de mi vida.
             ❤️
         </p>
 
         <br>
 
         <p>
-            No importa cuánto tiempo pase, quiero seguir creando
-            recuerdos contigo y acompañarte en cada paso.
+            No importa cuánto tiempo pase, quiero seguir viviendo
+            muchos momentos junto a ti <3
         </p>
 
         <div id="contador"></div>
