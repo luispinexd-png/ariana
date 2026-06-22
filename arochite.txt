@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luis ❤️ Ariana</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    padding:25px;
+    border-radius:20px;
+    max-width:700px;
+    margin:20px;
+}
+
+#contador{
+    font-size:1.5rem;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+button{
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#ff4f81;
+    font-size:18px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.heart{
+    position:fixed;
+    top:-20px;
+    animation:fall linear infinite;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>Luis ❤️ Ariana</h1>
+    <h2>Desde el 19 de abril 💕</h2>
+
+    <div class="card">
+        <h2>💌 Para Ariana</h2>
+
+        <p>
+            Ariana, gracias por cada momento que compartimos.
+            Desde que llegaste a mi vida, todo es más bonito.
+            Tu sonrisa alegra mis días y tu compañía hace que
+            cada momento valga la pena.
+            ❤️
+        </p>
+
+        <br>
+
+        <p>
+            No importa cuánto tiempo pase, quiero seguir creando
+            recuerdos contigo y acompañarte en cada paso.
+        </p>
+
+        <div id="contador"></div>
+
+        <button onclick="mensaje()">
+            Haz clic aquí ❤️
+        </button>
+    </div>
+</div>
+
+<script>
+
+const fechaInicio = new Date("2026-04-19");
+
+function actualizarContador(){
+
+    const hoy = new Date();
+
+    const diferencia = hoy - fechaInicio;
+
+    const dias = Math.floor(
+        diferencia / (1000 * 60 * 60 * 24)
+    );
+
+    document.getElementById("contador").innerHTML =
+    "Llevamos juntos " + dias + " días ❤️";
+}
+
+actualizarContador();
+setInterval(actualizarContador,1000);
+
+function mensaje(){
+    alert("Ariana ❤️ Te amo muchísimo. Gracias por estar en mi vida.");
+}
+
+// Corazones cayendo
+
+function crearCorazon(){
+
+    const corazon = document.createElement("div");
+
+    corazon.innerHTML = "❤️";
+
+    corazon.classList.add("heart");
+
+    corazon.style.left = Math.random()*100 + "vw";
+
+    corazon.style.fontSize =
+    (Math.random()*20 + 15) + "px";
+
+    corazon.style.animationDuration =
+    (Math.random()*3 + 3) + "s";
+
+    document.body.appendChild(corazon);
+
+    setTimeout(()=>{
+        corazon.remove();
+    },6000);
+}
+
+setInterval(crearCorazon,300);
+
+</script>
+
+</body>
+</html>
